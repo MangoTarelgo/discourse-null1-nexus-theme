@@ -1,0 +1,5 @@
+en:
+  theme_metadata:
+    description: "Minimalist dark Discourse theme in the NULL1 NEXUS phosphor palette — dead phosphor green on near-black, amber warnings, red glitches. Built for a wallet-gated crypto/AI hub."
+    settings:
+      scanline_overlay: "Show a barely-visible CRT scanline overlay across the forum. Disable for a fully clean look."

@@ -1,0 +1,43 @@
+{
+  "name": "NULL1 NEXUS",
+  "about": "Минималистичная тёмная тема форума NULL1 NEXUS в фирменной фосфорно-зелёной гамме главного хаба (CRT-terminal: dead phosphor green on near-black, amber warnings, red glitches). Чистая читаемая разметка в традициях лучших IT/AI-форумов, без лишнего шума.",
+  "license_url": "https://opensource.org/licenses/MIT",
+  "component": false,
+  "authors": "NULL1 NEXUS",
+  "theme_version": "1.0.0",
+  "color_schemes": {
+    "NEXUS Dark": {
+      "primary": "c8e6cf",
+      "primary-very-low": "131713",
+      "primary-low": "222924",
+      "primary-medium": "667669",
+      "primary-high": "8ca292",
+      "primary-very-high": "b4cfba",
+      "secondary": "030503",
+      "secondary-very-low": "071009",
+      "secondary-low": "0d1710",
+      "secondary-medium": "3e4840",
+      "secondary-high": "8ca292",
+      "secondary-very-high": "131713",
+      "tertiary": "3cff77",
+      "tertiary-low": "0e371a",
+      "tertiary-medium": "2a8f4d",
+      "tertiary-high": "7ddf9a",
+      "quaternary": "2a8f4d",
+      "header_background": "050a06",
+      "header_primary": "7ddf9a",
+      "highlight": "ffb000",
+      "danger": "ff4433",
+      "danger-low": "210c09",
+      "danger-medium": "8f2b22",
+      "success": "3cff77",
+      "success-low": "0a2311",
+      "success-medium": "2a8f4d",
+      "love": "ff4433",
+      "love-low": "210c09",
+      "wiki": "ffb000",
+      "selected": "0e371a",
+      "hover": "3cff771f"
+    }
+  }
+}
