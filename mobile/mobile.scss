@@ -1,0 +1,25 @@
+/* NULL1 NEXUS · mobile refinements */
+
+.d-header .title {
+  letter-spacing: 0.08em;
+  font-size: 0.9em;
+}
+
+/* roomier tap targets without visual noise */
+.nav-pills > li > a {
+  padding: 0.6em 0.9em;
+}
+
+nav.post-controls .actions button {
+  padding: 0.55em 0.7em;
+}
+
+/* keep the composer legible above the keyboard */
+#reply-control {
+  border-top-color: rgba(60, 255, 119, 0.2);
+}
+
+.topic-list .topic-list-item {
+  padding-top: 0.35em;
+  padding-bottom: 0.35em;
+}

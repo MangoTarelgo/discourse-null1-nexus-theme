@@ -1,0 +1,39 @@
+/* NULL1 NEXUS · desktop refinements */
+
+/* slightly wider, calmer reading column */
+#main-outlet {
+  padding-top: 2.2em;
+}
+
+/* topic list: give rows a touch of air */
+.topic-list .topic-list-item {
+  padding-top: 0.15em;
+  padding-bottom: 0.15em;
+}
+
+/* composer centered and grounded */
+#reply-control .grippie {
+  background: var(--nx-ph-dead);
+}
+
+/* timeline on the right reads like a signal meter */
+.timeline-container {
+  .timeline-scrollarea {
+    border-color: var(--primary-low);
+  }
+
+  .timeline-scroller {
+    border-color: var(--nx-ph-idle);
+  }
+}
+
+/* suggested topics under the thread */
+.more-topics__list .topic-list-item:hover {
+  background: rgba(60, 255, 119, 0.03);
+}
+
+/* user card hover lift */
+.user-card.show,
+.group-card.show {
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.65), 0 0 30px rgba(60, 255, 119, 0.08);
+}
